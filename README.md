@@ -3,7 +3,7 @@
 Pelajar dari **SMP Negeri 1 Langsa (Spinsa)** dan anggota aktif **Spinsa Coding Club**. Saya fokus mengembangkan aplikasi web, gim ringan, dan utilitas digital.
 
 🌐 **Portofolio Resmi:** [iban-portofolio.my.id](https://iban-portofolio.my.id)  
-🎵 **TikTok:** https://tiktok.com/ibz_dev | https://tiktok.com/@king_iban2
+🎵 **TikTok:** https://tiktok.com/@ibz_dev| https://tiktok.com/@king_iban2
 
 ---
 
@@ -20,3 +20,4 @@ Pelajar dari **SMP Negeri 1 Langsa (Spinsa)** dan anggota aktif **Spinsa Coding 
 `HTML` • `CSS` • `JavaScript` • `Web Development` • `Open Source`
 
 *Profil resmi M. Abrar Algibran (Iban / Iban Dev / ibz_dev) – Spinsa Coding Club,
+*saya memiliki banyak nama panggilan
